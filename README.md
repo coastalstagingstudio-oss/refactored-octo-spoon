@@ -1,0 +1,1 @@
+# Coastal Staging Studio — Deploy Ready\nRun locally: npm install && npm run dev. Upload this root folder to GitHub and import to Vercel.
